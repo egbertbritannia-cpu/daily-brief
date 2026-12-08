@@ -1,0 +1,8 @@
+{
+  "name": "Bản Tin Riêng",
+  "description": "Ứng dụng cá nhân tự động tổng hợp tin tức theo chủ đề bạn quan tâm hằng ngày và tóm tắt ngắn gọn như một bản báo cáo điều hành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
